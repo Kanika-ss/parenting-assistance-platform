@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Diet Plans for Kids</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles/style3.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Breakfast Section -->
+        <div class="meal-section" id="breakfast">
+            <h2 class="meal-title">Breakfast</h2>
+            <div class="meal-items">
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/bread_butter.jpg') }}" alt="Bread with Butter and Boiled Egg">
+                    <h3>Bread with Butter and Boiled Egg</h3>
+                    <p>A quick, protein-rich start to the day.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/banana.jpg') }}" alt="Banana with Peanut Butter">
+                    <h3>Banana with Peanut Butter</h3>
+                    <p>Slice a banana and spread some peanut butter for energy.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/cereals_milk.jpg') }}" alt="Milk with Cornflakes or Oats">
+                    <h3>Milk with Cornflakes or Oats</h3>
+                    <p>Add a few nuts or fruits for variety.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Lunch Section -->
+        <div class="meal-section" id="lunch">
+            <h2 class="meal-title">Lunch</h2>
+            <div class="meal-items">
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/curd_rice.jpg') }}" alt="Curd Rice">
+                    <h3>Curd Rice</h3>
+                    <p>Mix curd with leftover rice, sprinkle salt, and garnish with coriander.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/roti_roll.jpg') }}" alt="Roti Roll">
+                    <h3>Roti Roll</h3>
+                    <p>Roll a chapati with butter, jam, or simple grated cheese.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/cheese_sandwich.jpg') }}" alt="Bread with Cheese">
+                    <h3>Bread with Paneer/Cheese</h3>
+                    <p>Toast or plain, with a sprinkle of salt and pepper.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Snacks Section -->
+        <div class="meal-section" id="snacks">
+            <h2 class="meal-title">Snacks</h2>
+            <div class="meal-items">
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/fruit_bowl.jpg') }}" alt="Fruit Bowl">
+                    <h3>Fruit Bowl</h3>
+                    <p>Cut seasonal fruits and add a drizzle of honey.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/peanut_chikki.jpg') }}" alt="Peanut Chikki">
+                    <h3>Peanut Chikki</h3>
+                    <p>Ready-made or store-bought as a quick, energy-packed snack.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/veg_sandwich.jpg') }}" alt="Vegetable Sandwich">
+                    <h3>Vegetable Sandwich</h3>
+                    <p>Bread slices with cucumber, tomato, and butter or mayonnaise.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Dinner Section -->
+        <div class="meal-section" id="dinner">
+            <h2 class="meal-title">Dinner</h2>
+            <div class="meal-items">
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/dal_rice.jpg') }}" alt="Dal with Rice or Roti">
+                    <h3>Dal with Rice or Roti</h3>
+                    <p>Cooked dal and rice with a little ghee for flavor.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/egg_wrap.jpg') }}" alt="Egg Wrap">
+                    <h3>Egg Wrap</h3>
+                    <p>Scramble an egg and roll it in a chapati with a bit of ketchup.</p>
+                </div>
+                <div class="meal-item">
+                    <img src="{{ url_for('static', filename='images/veg_poha.jpg') }}" alt="Vegetable Poha">
+                    <h3>Vegetable Poha</h3>
+                    <p>Flattened rice tossed lightly with veggies (optional).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

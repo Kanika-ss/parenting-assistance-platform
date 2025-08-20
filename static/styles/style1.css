@@ -1,0 +1,82 @@
+/* General Styles */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #E3F2FD;
+    margin: 0;
+    padding: 0;
+    color: #000;
+    line-height: 1.6;
+}
+
+/* Section Container */
+.section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Title */
+.title h1 {
+    font-family: "Inter", sans-serif;
+    color: #724ae8;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Content Section */
+.writing {
+    font-family: "Arial", sans-serif;
+    background-color: #dde4ff;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+/* Headings */
+.writing h3 {
+    color: #724ae8;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Paragraphs */
+.writing p {
+    margin: 10px 0;
+    color: #000;
+}
+
+/* Lists */
+.writing ul {
+    margin: 10px 20px;
+    padding-left: 20px;
+}
+
+.writing li {
+    margin: 5px 0;
+}
+
+/* Media Query for Responsiveness */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .writing {
+        padding: 10px;
+    }
+
+    .writing h3 {
+        font-size: 18px;
+    }
+}

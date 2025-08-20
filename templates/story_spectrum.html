@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <title>StorySpectrum</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles/style2.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="card-wrapper">
+            <ul class="card-list">
+                <li class="card-item">
+                    <a href="https://www.youtube.com/watch?v=W6wVU5b5nQk" class="card-link">
+                        <img src="{{ url_for('static', filename='images/1.png') }}" alt="Card Image" class="card-image">
+                        <p class="badge video1">Mastering Happiness</p>
+                        <h2 class="card-title">A charming story about appreciating life's sweet moments and managing challenges with positivity. Perfect for learning to balance joy and growth.</h2>
+                        <button class="card-button material-symbols-rounded">arrow_forward</button>
+                    </a>
+                </li>
+                <li class="card-item">
+                    <a href="https://www.youtube.com/watch?v=HisYsqqszq0" class="card-link">
+                        <img src="{{ url_for('static', filename='images/2.png') }}" alt="Card Image" class="card-image">
+                        <p class="badge video2">The Pencil’s Tale</p>
+                        <h2 class="card-title">This inspiring story uses a pencil to teach valuable lessons about learning from mistakes and always improving yourself.</h2>
+                        <button class="card-button material-symbols-rounded">arrow_forward</button>
+                    </a>
+                </li>
+                <li class="card-item">
+                    <a href="https://www.youtube.com/watch?v=5Z772W7HMLQ" class="card-link">
+                        <img src="{{ url_for('static', filename='images/3.png') }}" alt="Card Image" class="card-image">
+                        <p class="badge video3">Story About Honesty</p>
+                        <h2 class="card-title">A heartfelt narrative that highlights the value of being truthful, building trust, and understanding the beauty of honesty.</h2>
+                        <button class="card-button material-symbols-rounded">arrow_forward</button>
+                    </a>
+                </li>
+                <li class="card-item">
+                    <a href="https://www.youtube.com/watch?v=qkgzZGc1gmo" class="card-link">
+                        <img src="{{ url_for('static', filename='images/4.png') }}" alt="Card Image" class="card-image">
+                        <p class="badge video4">The Whisper of Truth</p>
+                        <h2 class="card-title">A story about honesty and integrity, teaching us that the truth always finds its way and fosters trust, even in the most challenging times.</h2>
+                        <button class="card-button material-symbols-rounded">arrow_forward</button>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div> 
+</body>
+</html>
